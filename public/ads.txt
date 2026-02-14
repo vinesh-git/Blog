@@ -1,0 +1,13 @@
+google.com, pub-XXXXXXXXXX, DIRECT, f08c47fec0942fa0
+
+# Replace pub-XXXXXXXXXX with your actual AdSense Publisher ID
+# This file must be accessible at https://yourdomain.com/ads.txt
+
+# To find your Publisher ID:
+# 1. Go to https://www.google.com/adsense
+# 2. Navigate to Account > Account Information
+# 3. Copy your Publisher ID (starts with "pub-")
+
+# Additional ad networks (if you use them):
+# Example for Media.net:
+# media.net, XXXXXXX, DIRECT
